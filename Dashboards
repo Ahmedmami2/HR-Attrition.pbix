@@ -1,5 +1,9 @@
 # Page 1 — Overview Dashboard (Global workforce snapshot)
-https://github.com/Ahmedmami2/HR-Attrition.pbix/blob/cd98cf91fa77a68419fe09973726a978905a1550/Page%201.png
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ahmedmami2/HR-Attrition.pbix/cd98cf91fa77a68419fe09973726a978905a1550/Page%201.png" alt="Page 1 - Overview" width="900"/>
+</p>
+
+**Figure 1** — Overview: high-level KPIs, demographics, tenure distribution, income by role.
 **Purpose**  
 Provide a fast executive-level portrait of the workforce so stakeholders can understand employee composition before diving into attrition.
 
