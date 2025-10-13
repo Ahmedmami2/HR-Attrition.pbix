@@ -1,0 +1,120 @@
+# Page 1 — Overview Dashboard (Global workforce snapshot)
+
+**Purpose**  
+Provide a fast executive-level portrait of the workforce so stakeholders can understand employee composition before diving into attrition.
+
+**Filters (top row)**  
+- Department, Age (bins), BusinessTravel, EducationField, Gender, JobRole — these slicers drive all visuals on the page.
+
+**Main KPIs (top)**  
+- **Employee Count:** 1470 (total records).  
+- **Average Age:** 36.92.  
+- **Average Monthly Income:** 6.50K.  
+- **Average Percent Salary Hike:** 15.21.  
+- **Satisfaction Gauge:** average satisfaction value with min/max range.
+
+**Visuals walkthrough (left → right, top → bottom)**  
+- *Count of Employees by EducationField* — bar chart shows dominant education areas (Life Science, Medical, etc.).  
+- *Count of Employees by Age* — histogram shows distribution with mode around early 30s.  
+- *Count of Employees by Years at Company* — skewed to lower tenure, many employees under 10 years.  
+- *Count of employees by Gender* — pie chart (Male 60% / Female 40%).  
+- *Count of Employees by Department* — donut chart indicating proportions (Research, Sales, HR…).  
+- *Average Monthly Income by JobRole* — horizontal bar showing large income differences (Manager, Research Director highest).
+
+**Key insights**  
+- Workforce concentrated in **R&D and Sales**.  
+- Most employees are **30–40 years old** with many under 10 years of tenure — highlights the importance of early-career retention.  
+- Clear pay differences across roles that could affect retention.
+
+**Spoken script (read during demo)**  
+“Here’s a high-level snapshot of our workforce. Use the slicers to narrow the view. We have 1,470 employees with mean age about 37 and average monthly income of 6.5K. The histograms show many employees have less than 10 years at the company — so onboarding and early retention are crucial. Income-by-role highlights potential compensation gaps.”
+
+**Suggested screenshot file name:** `Screenshots/Page1_Overview.png`
+
+---
+
+# Page 2 — Attrition Factors Dashboard (Why people leave)
+
+**Purpose**  
+Compare those who left vs. those who stayed and surface the primary correlates of attrition (age, income, overtime, tenure, role).
+
+**Filters (top row)**  
+Same slicers as Page 1 to allow segmentation.
+
+**Main KPIs**  
+- **Total Employees:** 1470  
+- **Average Monthly Income:** 6.50K  
+- **Attrition Rate:** 16.1%  
+- **Attrition Count:** 237
+
+**Visuals walkthrough**  
+- *Attrition rate by Age (bar)* — percent attrition for each age bucket; highest among younger employees.  
+- *Attrition count by Gender (pie)* — absolute counts and percent by gender.  
+- *Attrition rate by OverTime (small chart/line)* — shows overtime correlates to higher attrition.  
+- *Attrition rate by Years at Company (line)* — high attrition in early tenure (0–2 years), possible later spikes.  
+- *Attrition rate by Monthly Income (horizontal bar)* — higher attrition in lower-income bins.  
+- *Attrition rate by JobRole (line/rank)* — roles like Sales Rep show highest attrition percentages.
+
+**Key insights**  
+- **Younger employees** and **lower-paid** employees have higher attrition.  
+- **Frequent overtime** strongly correlates with leaving.  
+- **Certain job roles** (sales, laboratory, entry-level technical roles) are at higher risk.
+
+**Spoken script**  
+“This page reveals drivers of attrition. The attrition rate is 16.1% (237 employees). Younger age groups and low-income bins show the greatest attrition. Overtime is a clear risk factor, and certain job roles present consistent turnover issues — these are priority targets for retention measures.”
+
+**Suggested screenshot file name:** `Screenshots/Page2_AttritionFactors.png`
+
+---
+
+# Page 3 — Focus on Departed Employees (Deep dive)
+
+**Purpose**  
+Isolate and analyze only the employees who left (`Attrition = Yes`) to extract actionable profiles and timing patterns.
+
+**Recommended visuals**  
+- Cohort chart: Count of departed by Age × Years at Company.  
+- Heatmap: Attrition intensity by Department and JobRole.  
+- Boxplots or side-by-side bars: Satisfaction & Income for Departed vs Stayed.  
+- Trend (if time data exists): departures over months/years.  
+- Pareto chart: Top roles/departments contributing to 80% of departures.
+
+**Key insights**  
+- Departed employees often have **low satisfaction** and **lower income**, concentrated in Sales and entry-level roles.  
+- The **0–2 year** period is a critical window for turnover — focus onboarding and early-career retention.
+
+**Spoken script**  
+“This focus view isolates those who left to identify where to act. Most departures occur in the first two years and concentrate in certain roles — we should prioritize onboarding improvements, mentorship, and pay review for vulnerable roles.”
+
+**Suggested screenshot file name:** `Screenshots/Page3_DepartedFocus.png`
+
+---
+
+# Tooltips (custom)
+
+**What they contain (on hover)**  
+- Attrition Rate (%) for the hovered segment  
+- Average Satisfaction Score for the segment  
+- Average Monthly Income for the segment  
+- Count of Employees in the segment  
+- Mean Years at Company
+
+**Purpose**  
+Provide immediate contextual numbers without cluttering visuals. Ideal for quick exploration or during live demos.
+
+**Spoken example while demoing**  
+“Hovering over the Sales bar reveals an attrition rate of 22.3%, average satisfaction 2.6, and 320 employees — this helps explain why Sales is high priority.”
+
+---
+
+# Bookmarks (saved views)
+
+**Implemented bookmarks**  
+- **Executive View:** compact KPIs for leadership (minimal visuals).  
+- **Reset All:** clears all slicers to default state.  
+- **Toggle Views:** switches selected visuals between `Attrition Rate` and `Number of Employees Left`.
+
+**How to use them in a demo**  
+- Start with **Executive View** for non-technical stakeholders.  
+- Use **Toggle Views** to switch between percentage and absolute numbers during Q&A.  
+- Finish demo with **Reset All** to return to baseline.
